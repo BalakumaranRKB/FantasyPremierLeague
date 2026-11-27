@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "gloss": {
+      "command": "C:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "C:\\Users\\Kumar\\.gloss\\gloss-mcp.mjs",
+        "E:\\FPL_Agentic_AI"
+      ]
+    }
+  }
+}
